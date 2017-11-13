@@ -7,3 +7,4 @@ Here are some existing providers for the Hyperclick package:
 * [hyperlink-hyperclick](https://atom.io/packages/hyperlink-hyperclick) Open URLs in your default browser
 * [flow-ide](https://atom.io/packages/flow-ide) Similar to `js-hyperclick`. Jump to variable declarations
 * [autocomplete-racer](https://atom.io/packages/autocomplete-racer) Jump to variable, function and module declarations in Rust
+* [css-hyperclick](https://atom.io/packages/css-hyperclick) Jump to @import for CSS
